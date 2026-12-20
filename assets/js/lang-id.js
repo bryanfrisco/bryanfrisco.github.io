@@ -91,11 +91,11 @@ window.I18N_ID = {
 
     'proj.title': 'Project pilihan',
     'proj.lede': 'Aplikasi yang saya rancang dan bangun, untuk kantor, untuk klien, dan untuk diri sendiri.',
-    'proj.a.kind': 'Project skripsi, sedang dikembangkan',
-    'proj.a.p': 'Manajemen aset TI untuk tim Corporate IT, di Android dan web. Aplikasi ini mencatat siapa yang memegang setiap laptop, monitor, atau switch jaringan, lengkap dengan dokumen serah terima digital (BAST) yang ditandatangani dan jejak audit.',
+    'proj.a.kind': 'Berjalan di produksi sejak Agustus 2026',
+    'proj.a.p': 'Manajemen aset TI yang dipakai di seluruh grup perusahaan ASPIRE Stargate, di Android dan web. Aplikasi ini mencatat siapa yang memegang setiap laptop, monitor, atau switch jaringan, lengkap dengan dokumen serah terima digital (BAST) yang ditandatangani dan jejak audit.',
     'proj.private': 'Repositori privat',
     'proj.privateShort': 'Privat',
-    'proj.a.cap': 'Tampilan prototipe dengan data contoh.',
+    'proj.a.cap': 'Tampilan dengan data contoh.',
     'proj.b.kind': 'Prototipe IoT',
     'proj.b.p': 'ESP32 simulasi dengan empat sensor ultrasonik dan palang servo mengirim data lewat MQTT dengan TLS ke backend FastAPI. Petugas melihat denah slot secara langsung, membuka palang, dan mengatur ambang peringatan dari dashboard. Dilengkapi automated test.',
     'proj.code': 'Lihat kode di GitHub',
@@ -129,7 +129,7 @@ window.I18N_ID = {
     'now.3.t': 'Review integrasi bank',
     'now.3.p': 'Meninjau spesifikasi fungsional untuk koneksi transaksi host-to-host antara ERP dan sebuah bank nasional.',
     'now.4.t': 'Skripsi',
-    'now.4.p': 'CITE Assets, tahap proposal. Rencana evaluasinya memakai user acceptance testing dan System Usability Scale.',
+    'now.4.p': 'Skripsi saya tentang CITE Assets dan masih tahap proposal. Aplikasinya sudah berjalan di produksi; skripsi mengevaluasinya dengan user acceptance testing dan System Usability Scale.',
 
     'skills.title': 'Keahlian',
     'skills.prog': 'Pemrograman',
