@@ -1,1 +1,21 @@
+# Hosting and tooling
 .vercel
+node_modules/
+.wrangler/
+worker/.wrangler/
+
+# Secrets (Worker secrets live in Cloudflare, never in the repo)
+.env
+.env.*
+.dev.vars
+worker/.dev.vars
+
+# CV and other documents stay private; the CV is served by the Worker
+*.pdf
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini

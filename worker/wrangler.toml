@@ -1,0 +1,21 @@
+name = "bryanfrisco-contact"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+account_id = "12938a1224b58653796c35325299dace"
+
+[vars]
+ALLOWED_ORIGINS = "https://bryanfrisco.github.io"
+ALLOWED_HOSTNAMES = "bryanfrisco.github.io"
+
+[[kv_namespaces]]
+binding = "STORE"
+id = "1f6132d439774fce92d7c162f4f8f0d8"
+
+# Secrets (never put them in this file). Set each with: npx wrangler secret put <NAME>
+#   TURNSTILE_SECRET   Turnstile secret key
+#   SIGNING_SECRET     any random string of 32+ characters, signs CV links
+#   CONTACT_TO         inbox that receives form messages
+#   CONTACT_EMAIL      email shown after the bot check
+#   CONTACT_WHATSAPP   WhatsApp number shown after the bot check, e.g. 6281234567890
+#   RESEND_API_KEY     to send mail with Resend (or set FORMSPREE_ENDPOINT instead)

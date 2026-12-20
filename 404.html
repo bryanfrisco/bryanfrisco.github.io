@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found | Bryan Frisco Peraira</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/media/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+</head>
+<body>
+    <main class="block">
+        <div class="wrap">
+            <ol class="statusbar statusbar-small" aria-label="Status: not found">
+                <li class="is-past">Request</li>
+                <li class="is-current">Not found</li>
+            </ol>
+            <h1 class="hero-name" style="margin-top:2rem">404</h1>
+            <p class="section-lede">This page doesn't exist. The portfolio is on the home page.</p>
+            <p style="margin-top:2rem"><a class="btn btn-primary" href="/">Go to the home page</a></p>
+        </div>
+    </main>
+</body>
+</html>

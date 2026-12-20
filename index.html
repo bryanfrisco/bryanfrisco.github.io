@@ -1,1126 +1,556 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bryan Frisco Peraira - Developer Portfolio</title>
-    <link rel="icon" type="image/x-icon" href="/media/favicon.ico">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #0a0a0a;
-            --surface: #151515;
-            --text: #e8e8e8;
-            --text-dim: #8a8a8a;
-            --accent: #00ff88;
-            --accent-dim: #00cc6a;
-            --border: #2a2a2a;
-        }
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bryan Frisco Peraira | Software Developer, ERP &amp; Backend</title>
+    <meta name="description" content="Bryan Frisco Peraira is a software developer in Jakarta who builds Odoo ERP modules, backend services, and web and mobile apps. Open to full-time and freelance work.">
+    <meta name="author" content="Bryan Frisco Peraira">
+    <link rel="canonical" href="https://bryanfrisco.github.io/">
+    <meta name="theme-color" content="#EEF1F4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141A2B" media="(prefers-color-scheme: dark)">
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Bryan Frisco Peraira">
+    <meta property="og:title" content="Bryan Frisco Peraira | Software Developer, ERP &amp; Backend">
+    <meta property="og:description" content="I build business software people use every day: Odoo ERP modules, web and mobile apps, and the integrations between them.">
+    <meta property="og:url" content="https://bryanfrisco.github.io/">
+    <meta property="og:image" content="https://bryanfrisco.github.io/media/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Bryan Frisco Peraira, software developer for ERP and backend">
+    <meta property="profile:first_name" content="Bryan Frisco">
+    <meta property="profile:last_name" content="Peraira">
+    <meta name="twitter:card" content="summary_large_image">
 
-        body {
-            font-family: 'IBM Plex Mono', monospace;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
+    <link rel="icon" href="/media/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,500;0,700;1,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/site.css">
 
-        /* Cursor effect */
-        body::before {
-            content: '';
-            position: fixed;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(0, 255, 136, 0.1) 0%, transparent 70%);
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0;
-            transition: opacity 0.3s;
-        }
+    <script>
+        (function () {
+            var d = document.documentElement, t = null, l = null;
+            try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            d.setAttribute('data-theme', t);
+            var q = new URLSearchParams(location.search).get('lang');
+            if (q === 'id' || q === 'en') l = q;
+            if (l === 'id') d.setAttribute('data-lang-pending', 'id');
+        })();
+    </script>
 
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            padding: 2rem 4rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 1000;
-            background: linear-gradient(180deg, var(--bg) 0%, transparent 100%);
-            animation: slideDown 0.6s ease-out;
-        }
-
-        @keyframes slideDown {
-            from {
-                transform: translateY(-100%);
-                opacity: 0;
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://bryanfrisco.github.io/#person",
+                "name": "Bryan Frisco Peraira",
+                "alternateName": ["Bryan Frisco", "bryanfrisco"],
+                "url": "https://bryanfrisco.github.io/",
+                "image": "https://bryanfrisco.github.io/media/bryan-frisco-peraira.jpg",
+                "jobTitle": "Software Developer, ERP & Backend",
+                "description": "Software developer in Jakarta who builds Odoo ERP modules, backend services, and web and mobile apps.",
+                "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
+                "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Esa Unggul" },
+                "knowsAbout": ["Odoo", "ERP", "Python", "PostgreSQL", "FastAPI", "Next.js", "React Native", "Supabase", "Backend development"],
+                "knowsLanguage": ["id", "en"],
+                "sameAs": ["https://github.com/bryanfrisco"]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://bryanfrisco.github.io/#website",
+                "url": "https://bryanfrisco.github.io/",
+                "name": "Bryan Frisco Peraira",
+                "inLanguage": ["en", "id"],
+                "publisher": { "@id": "https://bryanfrisco.github.io/#person" }
+            },
+            {
+                "@type": "ProfilePage",
+                "url": "https://bryanfrisco.github.io/",
+                "name": "Bryan Frisco Peraira | Software Developer, ERP & Backend",
+                "dateModified": "2026-12-20",
+                "mainEntity": { "@id": "https://bryanfrisco.github.io/#person" }
             }
-            to {
-                transform: translateY(0);
-                opacity: 1;
-            }
-        }
-
-        .logo {
-            font-family: 'Syne', sans-serif;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--accent);
-            letter-spacing: -0.02em;
-        }
-
-        nav ul {
-            display: flex;
-            gap: 3rem;
-            list-style: none;
-        }
-
-        nav a {
-            color: var(--text-dim);
-            text-decoration: none;
-            font-size: 0.85rem;
-            transition: color 0.3s;
-            position: relative;
-        }
-
-        nav a::after {
-            content: '';
-            position: absolute;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 1px;
-            background: var(--accent);
-            transition: width 0.3s;
-        }
-
-        nav a:hover {
-            color: var(--accent);
-        }
-
-        nav a:hover::after {
-            width: 100%;
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 0 4rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 50%;
-            height: 100%;
-            background: linear-gradient(135deg, transparent 0%, rgba(0, 255, 136, 0.03) 100%);
-            pointer-events: none;
-        }
-
-        .hero-container {
-            display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 4rem;
-            align-items: center;
-            max-width: 1400px;
-            width: 100%;
-        }
-
-        .hero-content {
-            animation: fadeInUp 0.8s ease-out 0.2s both;
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .hero-label {
-            font-size: 0.8rem;
-            color: var(--text-dim);
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            margin-bottom: 1rem;
-            animation: fadeInUp 0.8s ease-out 0.3s both;
-        }
-
-        h1 {
-            font-family: 'Syne', sans-serif;
-            font-size: clamp(3rem, 8vw, 5rem);
-            font-weight: 700;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            letter-spacing: -0.03em;
-            animation: fadeInUp 0.8s ease-out 0.4s both;
-        }
-
-        .hero-subtitle {
-            font-size: 1.2rem;
-            color: var(--text-dim);
-            max-width: 600px;
-            margin-bottom: 3rem;
-            animation: fadeInUp 0.8s ease-out 0.5s both;
-        }
-
-        .hero-cta {
-            display: inline-flex;
-            gap: 1rem;
-            animation: fadeInUp 0.8s ease-out 0.6s both;
-        }
-
-        .hero-image {
-            animation: fadeInUp 0.8s ease-out 0.7s both;
-        }
-
-        .profile-photo {
-            width: 350px;
-            height: 350px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid var(--accent);
-            box-shadow: 0 0 40px rgba(0, 255, 136, 0.2);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .profile-photo:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 60px rgba(0, 255, 136, 0.3);
-        }
-
-        .btn {
-            padding: 1rem 2rem;
-            border: 1px solid var(--border);
-            background: transparent;
-            color: var(--text);
-            text-decoration: none;
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.85rem;
-            cursor: pointer;
-            transition: all 0.3s;
-            position: relative;
-            overflow: hidden;
-            display: inline-block;
-        }
-
-        .btn::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: var(--accent);
-            transition: left 0.3s;
-            z-index: -1;
-        }
-
-        .btn:hover::before {
-            left: 0;
-        }
-
-        .btn:hover {
-            color: var(--bg);
-            border-color: var(--accent);
-        }
-
-        .btn-primary {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: var(--bg);
-        }
-
-        .btn-primary::before {
-            background: var(--bg);
-        }
-
-        .btn-primary:hover {
-            color: var(--accent);
-        }
-
-        /* Section Styles */
-        section {
-            padding: 8rem 4rem;
-            position: relative;
-        }
-
-        .section-label {
-            font-size: 0.75rem;
-            color: var(--accent);
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            margin-bottom: 1rem;
-        }
-
-        h2 {
-            font-family: 'Syne', sans-serif;
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            font-weight: 600;
-            margin-bottom: 3rem;
-            letter-spacing: -0.02em;
-        }
-
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            max-width: 1200px;
-        }
-
-        .about-text {
-            font-size: 1rem;
-            color: var(--text-dim);
-            line-height: 1.8;
-        }
-
-        .about-text p {
-            margin-bottom: 1.5rem;
-        }
-
-        .about-stats {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 2rem;
-        }
-
-        .stat {
-            padding: 2rem;
-            border: 1px solid var(--border);
-            background: var(--surface);
-            transition: transform 0.3s, border-color 0.3s;
-        }
-
-        .stat:hover {
-            transform: translateY(-4px);
-            border-color: var(--accent);
-        }
-
-        .stat-number {
-            font-family: 'Syne', sans-serif;
-            font-size: 2.5rem;
-            color: var(--accent);
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-
-        .stat-label {
-            font-size: 0.85rem;
-            color: var(--text-dim);
-        }
-
-        /* Skills Section */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            max-width: 1200px;
-        }
-
-        .skill-category {
-            padding: 2rem;
-            border: 1px solid var(--border);
-            background: var(--surface);
-            transition: all 0.3s;
-        }
-
-        .skill-category:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
-        }
-
-        .skill-category h3 {
-            font-family: 'Syne', sans-serif;
-            font-size: 1.2rem;
-            margin-bottom: 1.5rem;
-            color: var(--accent);
-        }
-
-        .skill-list {
-            list-style: none;
-        }
-
-        .skill-list li {
-            padding: 0.5rem 0;
-            color: var(--text-dim);
-            font-size: 0.9rem;
-            position: relative;
-            padding-left: 1.5rem;
-        }
-
-        .skill-list li::before {
-            content: '▹';
-            position: absolute;
-            left: 0;
-            color: var(--accent);
-        }
-
-        /* Projects Section */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 3rem;
-            max-width: 1200px;
-        }
-
-        .project-card {
-            border: 1px solid var(--border);
-            background: var(--surface);
-            overflow: hidden;
-            transition: all 0.3s;
-        }
-
-        .project-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-8px);
-            box-shadow: 0 10px 40px rgba(0, 255, 136, 0.1);
-        }
-
-        /* Image Carousel */
-        .project-carousel {
-            position: relative;
-            width: 100%;
-            height: 250px;
-            overflow: hidden;
-            background: var(--bg);
-        }
-
-        .carousel-container {
-            display: flex;
-            transition: transform 0.5s ease;
-            height: 100%;
-        }
-
-        .carousel-slide {
-            min-width: 100%;
-            height: 100%;
-        }
-
-        .carousel-slide img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .carousel-controls {
-            position: absolute;
-            bottom: 1rem;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            gap: 0.5rem;
-            z-index: 10;
-        }
-
-        .carousel-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--text-dim);
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-
-        .carousel-dot.active {
-            background: var(--accent);
-            width: 24px;
-            border-radius: 4px;
-        }
-
-        .carousel-arrow {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(0, 0, 0, 0.5);
-            color: var(--text);
-            border: none;
-            padding: 1rem;
-            cursor: pointer;
-            font-size: 1.2rem;
-            transition: all 0.3s;
-            z-index: 10;
-        }
-
-        .carousel-arrow:hover {
-            background: var(--accent);
-            color: var(--bg);
-        }
-
-        .carousel-arrow.prev {
-            left: 0;
-        }
-
-        .carousel-arrow.next {
-            right: 0;
-        }
-
-        /* Project Info */
-        .project-info {
-            padding: 2rem;
-        }
-
-        .project-title {
-            font-family: 'Syne', sans-serif;
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: var(--text);
-        }
-
-        .project-description {
-            color: var(--text-dim);
-            line-height: 1.7;
-            margin-bottom: 1.5rem;
-            font-size: 0.9rem;
-        }
-
-        .project-links {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        .project-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            border: 1px solid var(--border);
-            color: var(--text);
-            text-decoration: none;
-            font-size: 0.85rem;
-            transition: all 0.3s;
-        }
-
-        .project-link:hover {
-            border-color: var(--accent);
-            color: var(--accent);
-            transform: translateY(-2px);
-        }
-
-        .project-link svg {
-            width: 18px;
-            height: 18px;
-        }
-
-        /* Contact Section */
-        .contact-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .contact-intro {
-            text-align: center;
-            font-size: 1.1rem;
-            color: var(--text-dim);
-            margin-bottom: 3rem;
-        }
-
-        .contact-form {
-            display: grid;
-            gap: 1.5rem;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        label {
-            font-size: 0.85rem;
-            color: var(--text-dim);
-            letter-spacing: 0.05em;
-        }
-
-        input,
-        textarea {
-            padding: 1rem;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            color: var(--text);
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 0.9rem;
-            transition: border-color 0.3s;
-        }
-
-        input:focus,
-        textarea:focus {
-            outline: none;
-            border-color: var(--accent);
-        }
-
-        textarea {
-            min-height: 150px;
-            resize: vertical;
-        }
-
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-        }
-
-        .form-message {
-            padding: 1rem;
-            border-radius: 4px;
-            margin-bottom: 1rem;
-            text-align: center;
-            display: none;
-        }
-
-        .form-message.success {
-            background: rgba(0, 255, 136, 0.1);
-            border: 1px solid var(--accent);
-            color: var(--accent);
-        }
-
-        .form-message.error {
-            background: rgba(255, 68, 68, 0.1);
-            border: 1px solid #ff4444;
-            color: #ff4444;
-        }
-
-        /* Footer */
-        footer {
-            padding: 3rem 4rem;
-            border-top: 1px solid var(--border);
-            text-align: center;
-            color: var(--text-dim);
-            font-size: 0.85rem;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .social-links a {
-            color: var(--text-dim);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .social-links a:hover {
-            color: var(--accent);
-        }
-
-        /* Responsive */
-        @media (max-width: 1024px) {
-            .hero-container {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            .hero-image {
-                order: -1;
-                display: flex;
-                justify-content: center;
-            }
-
-            .profile-photo {
-                width: 250px;
-                height: 250px;
-            }
-
-            .hero-content {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-            }
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                padding: 1.5rem 2rem;
-            }
-
-            nav ul {
-                gap: 1.5rem;
-            }
-
-            .hero,
-            section {
-                padding: 4rem 2rem;
-            }
-
-            h1 {
-                font-size: 2.5rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .form-row {
-                grid-template-columns: 1fr;
-            }
-
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* Scroll animations */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s, transform 0.6s;
-        }
-
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+        ]
+    }
+    </script>
 </head>
 <body>
-    <nav>
-        <div class="logo">BFP</div>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
 
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-label">Undergraduate Student</div>
-                <h1>Bryan Frisco Peraira</h1>
-                <p class="hero-subtitle">
-                    Computer Science student seeking apprenticeship opportunities to apply my skills in building modern web applications.
-                </p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">Get in touch</a>
-                    <a href="#skills" class="btn">View skills</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <!-- Replace 'your-photo.jpg' with your actual photo file -->
-                <img src="/media/mugshot.png" alt="Bryan Frisco Peraira" class="profile-photo">
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a class="mark" href="#top" aria-label="Bryan Frisco Peraira, back to top">BFP</a>
+            <nav aria-label="Main">
+                <ul class="nav-links">
+                    <li class="nav-optional"><a href="#work" data-i18n="nav.work">Work</a></li>
+                    <li class="nav-optional"><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li class="nav-optional"><a href="#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-tools">
+                <button class="tool" id="lang-toggle" type="button">ID</button>
+                <button class="tool" id="theme-toggle" type="button" aria-pressed="false">
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"/></svg>
+                </button>
             </div>
         </div>
-    </section>
+    </header>
 
-    <section id="about" class="fade-in">
-        <div class="section-label">About Me</div>
-        <h2>Who I am</h2>
-        <div class="about-content">
-            <div class="about-text">
-                <p>
-                    I'm a passionate developer with a focus on creating efficient, scalable, and user-friendly applications. 
-                    With years of experience in the field, I've worked on projects ranging from small startups to enterprise-level systems.
-                </p>
-                <p>
-                    My approach combines technical expertise with a deep understanding of user needs, ensuring that every 
-                    solution I build is not just functional, but truly valuable.
-                </p>
-                <p>
-                    When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, 
-                    or sharing knowledge with the developer community.
-                </p>
-            </div>
-            <div class="about-stats">
-                <div class="stat">
-                    <div class="stat-number">Excellent</div>
-                    <div class="stat-label">Campus Projects</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-label">Commitment</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">Ready</div>
-                    <div class="stat-label">To Learn</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">Eager</div>
-                    <div class="stat-label">For Growth</div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <h1 class="hero-name">
+                        <span class="line"><span>Bryan Frisco</span></span>
+                        <span class="line"><span>Peraira</span></span>
+                    </h1>
+                    <p class="hero-role" data-i18n="hero.role">Software developer for ERP and backend</p>
+                    <p class="hero-lede" data-i18n="hero.lede">I build business software people use every day: Odoo ERP modules, web and mobile apps, and the integrations between them. The modules I build at PT Stargate Pasific Resources run in production.</p>
 
-    <section id="skills" class="fade-in">
-        <div class="section-label">Expertise</div>
-        <h2>Skills & Technologies</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h3>Frontend</h3>
-                <ul class="skill-list">
-                    <li>React / Next.js</li>
-                    <li>JavaScript</li>
-                    <li>HTML5 / CSS3</li>
-                    <li>Tailwind CSS</li>
+                    <div class="hero-flow">
+                        <ol class="statusbar statusbar-hero">
+                            <li data-i18n="flow.req">Requirement</li>
+                            <li data-i18n="flow.build">Build</li>
+                            <li data-i18n="flow.test">Test</li>
+                            <li data-i18n="flow.prod">Production</li>
+                        </ol>
+                        <p class="flow-caption" data-i18n="hero.flow">The path every change I make takes to reach users.</p>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#work" data-i18n="hero.cta1">See my work</a>
+                        <a class="btn btn-ghost" href="#contact" data-i18n="hero.cta2">Get my CV</a>
+                    </div>
+                </div>
+
+                <figure class="hero-photo">
+                    <picture>
+                        <source srcset="/media/bryan-frisco-peraira.webp" type="image/webp">
+                        <img src="/media/bryan-frisco-peraira.jpg" width="720" height="908" alt="Portrait of Bryan Frisco Peraira" fetchpriority="high">
+                    </picture>
+                    <figcaption class="availability">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span data-i18n="hero.status">Open to full-time and freelance work. Remote-friendly.</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="block story" id="work" aria-labelledby="story-title">
+            <div class="wrap">
+                <div class="story-head">
+                    <h2 id="story-title" data-i18n="story.title">The office needed ERP and backend, so I learned it.</h2>
+                    <p class="section-lede" data-i18n="story.lede">I joined Corporate IT (CITE) at PT Stargate Pasific Resources as an IT intern in February 2026. The company runs on Odoo. This is how the year went.</p>
+                </div>
+            </div>
+
+            <div class="story-bar-wrap">
+                <div class="wrap">
+                    <ol class="statusbar statusbar-story" id="story-bar">
+                        <li data-i18n="stage.0">Joined</li>
+                        <li data-i18n="stage.1">Learning</li>
+                        <li data-i18n="stage.2">Building</li>
+                        <li data-i18n="stage.3">In production</li>
+                    </ol>
+                    <div class="story-progress" aria-hidden="true"><span></span></div>
+                </div>
+            </div>
+
+            <div class="wrap story-grid" id="story-track">
+                <ol class="story-steps">
+                    <li class="step" data-stage="0">
+                        <p class="step-date">Feb 2026</p>
+                        <h3 data-i18n="step.0.t">Joined Corporate IT</h3>
+                        <p data-i18n="step.0.p">I started as an IT intern in the CITE department of PT Stargate Pasific Resources, a mining company group. Day to day, I supported finance, procurement and HR users on Odoo: approval tiers, payment terms, access rights and posting errors.</p>
+                    </li>
+                    <li class="step" data-stage="1">
+                        <p class="step-date" data-i18n="step.1.d">Feb to Jun 2026</p>
+                        <h3 data-i18n="step.1.t">Learned Odoo on the job</h3>
+                        <p data-i18n="step.1.p">I didn't join as an ERP developer. The office needed one, so I learned Python, XML and QWeb, OWL JavaScript and PostgreSQL by working on real problems for real users.</p>
+                    </li>
+                    <li class="step" data-stage="2">
+                        <p class="step-date" data-i18n="step.2.d">Jul to Oct 2026</p>
+                        <h3 data-i18n="step.2.t">Shipped my first modules</h3>
+                        <p data-i18n="step.2.p">Ore sales invoices with CIF price formulas, demurrage and despatch invoices with printed layouts, manual USD exchange rates, budget checks on vendor bills and an outstanding purchase order dashboard. I also built the company's bilingual website.</p>
+                    </li>
+                    <li class="step" data-stage="3">
+                        <p class="step-date" data-i18n="step.3.d">Nov to Dec 2026</p>
+                        <h3 data-i18n="step.3.t">Put a new helpdesk into production</h3>
+                        <p data-i18n="step.3.p">I built a maintenance overview with breakdown KPIs, matched purchase requests against goods received, and launched the CITE Helpdesk, which replaced the Odoo Helpdesk Enterprise app in December 2026. Each change went through staging and user acceptance testing before release.</p>
+                    </li>
+                </ol>
+
+                <aside class="desk" aria-hidden="true">
+                    <div class="desk-head">
+                        <p class="desk-title" data-i18n="desk.title">On my desk</p>
+                        <p class="desk-count"><span id="desk-count">5</span> <span data-i18n="desk.items">items</span></p>
+                    </div>
+                    <ul class="desk-tags" id="desk-tags">
+                        <li data-stage="0" data-i18n="tag.support">User support</li>
+                        <li data-stage="0" data-i18n="tag.tiers">Approval tiers</li>
+                        <li data-stage="0" data-i18n="tag.terms">Payment terms</li>
+                        <li data-stage="0" data-i18n="tag.access">Access rights</li>
+                        <li data-stage="0" data-i18n="tag.posting">Posting errors</li>
+                        <li data-stage="1">Python</li>
+                        <li data-stage="1">XML / QWeb</li>
+                        <li data-stage="1">OWL JavaScript</li>
+                        <li data-stage="1">PostgreSQL</li>
+                        <li data-stage="1" data-i18n="tag.migrations">Migration scripts</li>
+                        <li data-stage="2" data-i18n="tag.ore">Ore sales invoices</li>
+                        <li data-stage="2" data-i18n="tag.demurrage">Demurrage and despatch</li>
+                        <li data-stage="2" data-i18n="tag.rates">Manual exchange rates</li>
+                        <li data-stage="2" data-i18n="tag.budget">Vendor bill budget checks</li>
+                        <li data-stage="2" data-i18n="tag.po">Purchase order dashboard</li>
+                        <li data-stage="2" data-i18n="tag.website">Company website</li>
+                        <li data-stage="3">CITE Helpdesk</li>
+                        <li data-stage="3" data-i18n="tag.maintenance">Maintenance overview</li>
+                        <li data-stage="3" data-i18n="tag.receipts">Requests vs goods received</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="block case" id="helpdesk" aria-labelledby="case-title">
+            <div class="wrap">
+                <article class="sheet">
+                    <div class="sheet-top">
+                        <p class="crumb" data-i18n="case.crumb">Built at PT Stargate Pasific Resources</p>
+                        <ol class="statusbar statusbar-small" aria-label="Release status: in production">
+                            <li class="is-past" data-i18n="flow.req">Requirement</li>
+                            <li class="is-past" data-i18n="flow.build">Build</li>
+                            <li class="is-past" data-i18n="flow.test">Test</li>
+                            <li class="is-done" data-i18n="flow.prod">Production</li>
+                        </ol>
+                    </div>
+
+                    <div class="case-intro">
+                        <div>
+                            <h2 id="case-title">CITE Helpdesk</h2>
+                            <p class="section-lede" data-i18n="case.lede">An Odoo module for IT and ERP requests. It replaced the Odoo Helpdesk Enterprise app and has been in production since December 2026.</p>
+                        </div>
+                        <dl class="fields">
+                            <div><dt data-i18n="case.f.status">Status</dt><dd data-i18n="case.v.status">In production since December 2026</dd></div>
+                            <div><dt data-i18n="case.f.role">My role</dt><dd data-i18n="case.v.role">Developer, from requirements to release</dd></div>
+                            <div><dt data-i18n="case.f.stack">Built with</dt><dd>Odoo 17, Python, OWL, PostgreSQL</dd></div>
+                            <div><dt data-i18n="case.f.tested">Tested with</dt><dd data-i18n="case.v.tested">Automated tests and user acceptance testing</dd></div>
+                        </dl>
+                    </div>
+
+                    <figure class="shot shot-wide">
+                        <img src="/media/work/cite-helpdesk-dashboard.webp" width="1400" height="626" loading="lazy" alt="CITE Helpdesk overview dashboard with counts of open, overdue and solved tickets, an SLA watch list and tickets waiting for approval">
+                    </figure>
+
+                    <div class="case-body">
+                        <div>
+                            <h3 data-i18n="case.does">What it does</h3>
+                            <ul class="checks">
+                                <li data-i18n="case.d1">A self-service portal where employees open and track requests</li>
+                                <li data-i18n="case.d2">Three-stage approval for requests that need it</li>
+                                <li data-i18n="case.d3">Response and resolution targets per priority, counted in working hours</li>
+                                <li data-i18n="case.d4">A dashboard for open, overdue and waiting tickets</li>
+                                <li data-i18n="case.d5">Old tickets migrated from the previous helpdesk</li>
+                                <li data-i18n="case.d6">A PDF user guide for employees</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 data-i18n="case.flow">How approval works</h3>
+                            <ol class="flow">
+                                <li data-i18n="case.a1">Employee opens a request</li>
+                                <li data-i18n="case.a2">Department approver</li>
+                                <li data-i18n="case.a3">IT review</li>
+                                <li data-i18n="case.a4">Head of Corporate IT</li>
+                                <li data-i18n="case.a5">IT team handles it</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="shot-pair">
+                        <figure class="shot">
+                            <img src="/media/work/cite-helpdesk-portal.webp" width="1088" height="340" loading="lazy" alt="Employee portal home page asking what the problem is today, with ERP Odoo and IT Support request cards">
+                        </figure>
+                        <figure class="shot">
+                            <img src="/media/work/cite-helpdesk-form.webp" width="1088" height="828" loading="lazy" alt="Four-step request form with problem categories and a live ticket summary">
+                        </figure>
+                    </div>
+                    <p class="note" data-i18n="case.caption">Screens from a local demo with sample data. The portal is in Indonesian, the language its users work in.</p>
+                </article>
+
+                <div class="office">
+                    <h3 data-i18n="office.title">Other work at the office</h3>
+                    <div class="office-grid">
+                        <div>
+                            <h4 data-i18n="office.fin.t">Finance and invoicing</h4>
+                            <p data-i18n="office.fin.p">Ore sales invoices with CIF price formulas, demurrage and despatch invoices, manual USD exchange rates, budget checks on vendor bills, and a WBS column in the General Ledger.</p>
+                        </div>
+                        <div>
+                            <h4 data-i18n="office.pro.t">Procurement</h4>
+                            <p data-i18n="office.pro.p">An outstanding purchase order dashboard, a purchase request import template, matching purchase requests against goods received, and purchasing limits for head office.</p>
+                        </div>
+                        <div>
+                            <h4 data-i18n="office.mnt.t">Maintenance</h4>
+                            <p data-i18n="office.mnt.p">Breakdown KPIs, a maintenance overview with interactive charts, multi-product selection and automatic part numbers.</p>
+                        </div>
+                        <div>
+                            <h4 data-i18n="office.sup.t">Everyday support</h4>
+                            <p data-i18n="office.sup.p">Approval tiers, payment terms, per-company email templates and Odoo Studio changes for finance, procurement and HR, plus fixing access, tax, budget and posting errors.</p>
+                        </div>
+                    </div>
+                    <p class="note" data-i18n="office.note">This code lives in private company repositories, so it isn't published.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="block projects" id="projects" aria-labelledby="projects-title">
+            <div class="wrap">
+                <h2 id="projects-title" data-i18n="proj.title">Selected projects</h2>
+                <p class="section-lede" data-i18n="proj.lede">Apps I designed and built, for work, for clients and on my own.</p>
+
+                <div class="stack">
+                    <article class="project" style="--i:0">
+                        <div class="project-text">
+                            <p class="kind" data-i18n="proj.a.kind">Thesis project, in development</p>
+                            <h3>CITE Assets</h3>
+                            <p data-i18n="proj.a.p">IT asset management for the Corporate IT team, on Android and the web. It tracks who holds each laptop, monitor or network switch, with signed digital handover documents (BAST) and a full audit trail.</p>
+                            <ul class="chips"><li>React Native (Expo)</li><li>TypeScript</li><li>Supabase</li></ul>
+                            <p class="project-links"><span class="private" data-i18n="proj.private">Private repository</span></p>
+                        </div>
+                        <figure class="project-media media-phones">
+                            <img src="/media/work/cite-assets-home.webp" width="402" height="860" loading="lazy" alt="CITE Assets home screen with asset counts by status and quick actions">
+                            <img src="/media/work/cite-assets-bast.webp" width="402" height="860" loading="lazy" alt="CITE Assets handover documents list with signed, awaiting and draft documents">
+                            <figcaption data-i18n="proj.a.cap">Prototype screens with sample data.</figcaption>
+                        </figure>
+                    </article>
+
+                    <article class="project" style="--i:1">
+                        <div class="project-text">
+                            <p class="kind" data-i18n="proj.b.kind">IoT prototype</p>
+                            <h3>Smart Parking</h3>
+                            <p data-i18n="proj.b.p">A simulated ESP32 with four ultrasonic sensors and a servo barrier sends readings over MQTT with TLS to a FastAPI backend. Staff see a live slot map, open the barrier and set alert thresholds from the dashboard. Covered by automated tests.</p>
+                            <ul class="chips"><li>Python</li><li>FastAPI</li><li>MQTT</li><li>SQLite</li><li>Wokwi</li></ul>
+                            <p class="project-links"><a class="link" href="https://github.com/bryanfrisco/smart-parking-management" target="_blank" rel="noopener" data-i18n="proj.code">View source on GitHub</a></p>
+                        </div>
+                        <figure class="project-media media-crop">
+                            <img src="/media/work/smart-parking.webp" width="1280" height="1308" loading="lazy" alt="Smart Parking dashboard showing two of four slots free, the barrier status and operator controls">
+                        </figure>
+                    </article>
+
+                    <article class="project" style="--i:2">
+                        <div class="project-text">
+                            <p class="kind" data-i18n="proj.c.kind">Corporate website</p>
+                            <h3>ASPIRE Stargate</h3>
+                            <p data-i18n="proj.c.p">A bilingual (English and Indonesian) website for ASPIRE Stargate. It's a static Astro site with content kept in data files, so pages are easy to update.</p>
+                            <ul class="chips"><li>Astro</li><li>i18n</li></ul>
+                            <p class="project-links">
+                                <a class="link" href="https://aspire-rouge-one.vercel.app" target="_blank" rel="noopener" data-i18n="proj.visit">Visit the site</a>
+                                <a class="link" href="https://github.com/bryanfrisco/aspire" target="_blank" rel="noopener" data-i18n="proj.code">View source on GitHub</a>
+                            </p>
+                        </div>
+                        <figure class="project-media media-crop">
+                            <img src="/media/work/aspire-website.webp" width="1400" height="875" loading="lazy" alt="ASPIRE Stargate home page with an aerial photo of the mine area">
+                        </figure>
+                    </article>
+                </div>
+
+                <h3 class="more-title" data-i18n="more.title">More projects</h3>
+                <ul class="more">
+                    <li>
+                        <div><h4 data-i18n="more.vape.t">Smoking and vape detection</h4><p class="kind" data-i18n="more.team">Team project</p></div>
+                        <p data-i18n="more.vape.p">Object detection with a browser control panel for up to five cameras, AI verification of each violation and GPS-tagged alerts.</p>
+                        <p class="more-stack">Python, YOLO, Gemini</p>
+                        <p class="more-link"><span class="private" data-i18n="proj.privateShort">Private</span></p>
+                    </li>
+                    <li>
+                        <div><h4 data-i18n="more.att.t">Intern attendance</h4><p class="kind" data-i18n="more.work">For the office</p></div>
+                        <p data-i18n="more.att.p">An installable web app with GPS geofencing and monthly timesheet export.</p>
+                        <p class="more-stack">Next.js, TypeScript, Supabase</p>
+                        <p class="more-link"><span class="private" data-i18n="proj.privateShort">Private</span></p>
+                    </li>
+                    <li>
+                        <div><h4>Bersihku</h4><p class="kind" data-i18n="more.freelance">Freelance</p></div>
+                        <p data-i18n="more.bersih.p">School cleanliness management for SMK Hang Tuah 1: teacher and student roles, duty rosters, reports with PDF export, a photo gallery and data backup.</p>
+                        <p class="more-stack">HTML, CSS, JavaScript</p>
+                        <p class="more-link"><a class="link" href="https://github.com/bryanfrisco/bersihku" target="_blank" rel="noopener" data-i18n="more.source">Source</a></p>
+                    </li>
+                    <li>
+                        <div><h4>Langkah Berdaya</h4><p class="kind" data-i18n="more.freelance">Freelance</p></div>
+                        <p data-i18n="more.lb.p">A bilingual landing page for a community empowerment NGO.</p>
+                        <p class="more-stack">HTML, CSS, JavaScript</p>
+                        <p class="more-link"><a class="link" href="https://github.com/bryanfrisco/Langkah-Berdaya-Web" target="_blank" rel="noopener" data-i18n="more.source">Source</a></p>
+                    </li>
+                    <li>
+                        <div><h4 data-i18n="more.mine.t">Mining Operations module</h4><p class="kind" data-i18n="more.practice">Practice project</p></div>
+                        <p data-i18n="more.mine.p">An Odoo module I built to teach myself before the internship: mining sites, heavy equipment maintenance schedules and shift production against targets.</p>
+                        <p class="more-stack">Odoo 17, Docker</p>
+                        <p class="more-link"><a class="link" href="https://github.com/bryanfrisco/odoo-mining-operations" target="_blank" rel="noopener" data-i18n="more.source">Source</a></p>
+                    </li>
+                    <li>
+                        <div><h4 data-i18n="more.campus.t">Campus projects</h4><p class="kind">2025</p></div>
+                        <p data-i18n="more.campus.p">An event admin panel, a complaint system with role-based access and activity logs, and student data management.</p>
+                        <p class="more-stack">Laravel, Filament, Docker</p>
+                        <p class="more-link"><a class="link" href="https://github.com/bryanfrisco?tab=repositories" target="_blank" rel="noopener" data-i18n="more.github">GitHub</a></p>
+                    </li>
                 </ul>
             </div>
-            <div class="skill-category">
-                <h3>Backend</h3>
-                <ul class="skill-list">
-                    <li>Node.js</li>
-                    <li>Python</li>
-                    <li>PHP</li>
-                    <li>REST APIs</li>
-                    <li>GraphQL</li>
+        </section>
+
+        <section class="block now" id="now" aria-labelledby="now-title">
+            <div class="wrap">
+                <h2 id="now-title" data-i18n="now.title">What I'm working on now</h2>
+                <ul class="now-list">
+                    <li>
+                        <h3 data-i18n="now.1.t">Odoo 17 to 18 migration</h3>
+                        <p data-i18n="now.1.p">Moving the company's custom modules to Odoo 18, with Odoo 20 planned next.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="now.2.t">Super app integration</h3>
+                        <p data-i18n="now.2.p">Connecting ERP modules to the company's employee mobile super app, starting with the helpdesk.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="now.3.t">Bank integration review</h3>
+                        <p data-i18n="now.3.p">Reviewing the functional spec for a host-to-host transaction link between the ERP and a national bank.</p>
+                    </li>
+                    <li>
+                        <h3 data-i18n="now.4.t">Thesis</h3>
+                        <p data-i18n="now.4.p">CITE Assets, at proposal stage. I plan to evaluate it with user acceptance testing and the System Usability Scale.</p>
+                    </li>
                 </ul>
             </div>
-            <div class="skill-category">
-                <h3>DevOps & Tools</h3>
-                <ul class="skill-list">
-                    <li>Git / GitHub</li>
-                    <li>Docker</li>
-                    <li>Linux / Bash</li>
-                </ul>
+        </section>
+
+        <section class="block skills" id="skills" aria-labelledby="skills-title">
+            <div class="wrap">
+                <h2 id="skills-title" data-i18n="skills.title">Skills</h2>
+                <dl class="skill-rows">
+                    <div><dt data-i18n="skills.prog">Programming</dt><dd>Python, JavaScript, TypeScript, PHP, SQL, HTML, CSS</dd></div>
+                    <div><dt data-i18n="skills.fw">Frameworks and platforms</dt><dd>Odoo 17 &amp; 18 (ORM, QWeb, OWL), FastAPI, Laravel, Filament, Next.js, React Native (Expo), Astro, Supabase</dd></div>
+                    <div><dt data-i18n="skills.data">Data and tools</dt><dd>PostgreSQL, MySQL / MariaDB, SQLite, Docker, Git, GitHub, Linux, MQTT, Postman</dd></div>
+                    <div><dt data-i18n="skills.way">How I work</dt><dd data-i18n="skills.way.v">Requirements analysis, functional spec review, automated testing, user acceptance testing, data migration, role-based access control, user documentation</dd></div>
+                    <div><dt data-i18n="skills.lang">Languages</dt><dd data-i18n="skills.lang.v">Indonesian (native), English</dd></div>
+                </dl>
             </div>
-            <div class="skill-category">
-                <h3>Other</h3>
-                <ul class="skill-list">
-                    <li>Agile / Scrum</li>
-                    <li>Unit Testing / TDD</li>
-                    <li>System Design</li>
-                    <li>Code Review</li>
-                    <li>Technical Writing</li>
-                </ul>
+        </section>
+
+        <section class="block about" id="about" aria-labelledby="about-title">
+            <div class="wrap about-grid">
+                <div class="about-main">
+                    <h2 id="about-title" data-i18n="about.title">About me</h2>
+                    <p class="about-text" data-i18n="about.p">I learned ERP and backend development because my office needed it. I picked it up on the job, and the new modules, features and bug fixes I've worked on are now in production, used by people across the office. That's how I work: learn what the job needs, then get it into people's hands.</p>
+
+                    <h3 data-i18n="edu.title">Education</h3>
+                    <div class="edu">
+                        <p class="edu-school">Universitas Esa Unggul, Jakarta</p>
+                        <p data-i18n="edu.degree">Bachelor of Informatics Engineering, 2023 to 2027 (expected). GPA 3.50 out of 4.00.</p>
+                        <p class="edu-thesis" data-i18n="edu.thesis"><strong>Thesis:</strong> Design and Development of a Cross-Platform IT Asset Management Information System for Web and Android Using React Native and Supabase (Case Study: Corporate IT Department of PT Stargate Pasific Resources). Proposal stage.</p>
+                    </div>
+
+                    <h3 data-i18n="out.title">Outside code</h3>
+                    <p data-i18n="out.p1">Padel is my main sport. I also play golf, billiards, bowling, mini soccer and basketball, and I'm on the university basketball team.</p>
+                    <p data-i18n="out.p2">I'm also into cybersecurity, AI tools and game development. My side project is LAST BUS: 03:17, a horror game I'm building in Roblox Studio.</p>
+                    <figure class="game">
+                        <img src="/media/work/last-bus.webp" width="1200" height="800" loading="lazy" alt="Low-poly 3D model of an old city bus with a Terminal Terakhir destination sign">
+                        <figcaption data-i18n="out.cap">The bus model for LAST BUS: 03:17.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="about-side">
+                    <h3 data-i18n="cert.title">Certificates and activities</h3>
+                    <ul class="certs">
+                        <li>
+                            <button class="cert" type="button" data-full="/media/certificates/internship-stargate-2026.webp">
+                                <img src="/media/certificates/internship-stargate-2026.webp" width="1200" height="849" loading="lazy" alt="">
+                                <span data-i18n="cert.1">Certificate of Competency, internship at PT Stargate Pasific Resources (2026)</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button class="cert" type="button" data-full="/media/certificates/ai-workshop-committee-2023.webp">
+                                <img src="/media/certificates/ai-workshop-committee-2023.webp" width="1200" height="849" loading="lazy" alt="">
+                                <span data-i18n="cert.2">Committee member, workshop "The Challenges of AI Towards the Society 5.0 Era" (2023)</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button class="cert" type="button" data-full="/media/certificates/leadership-training-2024.webp">
+                                <img src="/media/certificates/leadership-training-2024.webp" width="1200" height="849" loading="lazy" alt="">
+                                <span data-i18n="cert.3">Leadership Training Program, Faculty of Computer Science (2024)</span>
+                            </button>
+                        </li>
+                        <li class="cert-text">
+                            <span data-i18n="cert.4">3rd place with the university basketball team, ESGUL FEST 2025 external competition</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
+        </section>
+
+        <section class="block contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap">
+                <h2 id="contact-title" data-i18n="contact.title">Hiring, or have a project? Let's talk.</h2>
+                <p class="section-lede" data-i18n="contact.lede">I'm open to full-time and freelance work, and happy to work remotely. Send a message, or get my CV and direct contact details.</p>
+
+                <p class="setup-note" id="contact-setup" hidden data-i18n="contact.setup">The contact form is being set up. Until then, you can reach me on GitHub.</p>
+
+                <div class="contact-grid">
+                    <div class="panel reveal">
+                        <h3 data-i18n="reveal.title">CV and direct contact</h3>
+                        <p data-i18n="reveal.p">Pass a quick check so bots can't collect my phone number and email.</p>
+                        <div class="widget" id="reveal-widget"></div>
+                        <p class="status" id="reveal-status" role="status"></p>
+                        <ul class="reveal-list" id="reveal-list" hidden>
+                            <li><a class="btn btn-primary" id="cv-link" href="#" download data-i18n="reveal.cv">Download CV (PDF)</a></li>
+                            <li><span class="reveal-label" data-i18n="reveal.email">Email</span><a class="link" id="email-link" href="#"></a></li>
+                            <li><span class="reveal-label">WhatsApp</span><a class="link" id="wa-link" href="#" target="_blank" rel="noopener"></a></li>
+                        </ul>
+                        <p class="github-line"><span class="reveal-label">GitHub</span><a class="link" href="https://github.com/bryanfrisco" target="_blank" rel="noopener">github.com/bryanfrisco</a></p>
+                    </div>
+
+                    <form class="panel form" id="contact-form" novalidate>
+                        <h3 data-i18n="form.title">Send a message</h3>
+                        <div class="field">
+                            <label for="f-name" data-i18n="form.name">Name</label>
+                            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+                        </div>
+                        <div class="field">
+                            <label for="f-email" data-i18n="form.email">Email</label>
+                            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+                        </div>
+                        <div class="field">
+                            <label for="f-message" data-i18n="form.message">Message</label>
+                            <textarea id="f-message" name="message" rows="6" minlength="10" maxlength="4000" required></textarea>
+                        </div>
+                        <div class="hp" aria-hidden="true">
+                            <label for="f-website">Website</label>
+                            <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="widget" id="form-widget"></div>
+                        <button class="btn btn-primary" type="submit" id="send-btn" data-i18n="form.send">Send message</button>
+                        <p class="status" id="form-status" role="status"></p>
+                        <p class="note" data-i18n="form.limit">To stop spam, each network can send up to 3 messages an hour.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>&copy; 2026 Bryan Frisco Peraira</p>
+            <p><a class="link" href="https://github.com/bryanfrisco" target="_blank" rel="noopener">GitHub</a> <a class="link" href="#top" data-i18n="footer.top">Back to top</a></p>
         </div>
-    </section>
-
-    <section id="projects" class="fade-in">
-        <div class="section-label">My Work</div>
-        <h2>Projects</h2>
-        <div class="projects-grid">
-            
-            <!-- Project 1 -->
-            <div class="project-card">
-                <div class="project-carousel" data-carousel="0">
-                    <button class="carousel-arrow prev" onclick="moveSlide(0, -1)">‹</button>
-                    <button class="carousel-arrow next" onclick="moveSlide(0, 1)">›</button>
-                    <div class="carousel-container">
-                        <div class="carousel-slide">
-                            <img src="project1-img1.jpg" alt="Project 1 - Screenshot 1">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project1-img2.jpg" alt="Project 1 - Screenshot 2">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project1-img3.jpg" alt="Project 1 - Screenshot 3">
-                        </div>
-                    </div>
-                    <div class="carousel-controls">
-                        <span class="carousel-dot active" onclick="goToSlide(0, 0)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(0, 1)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(0, 2)"></span>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Project Name 1</h3>
-                    <p class="project-description">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus cum fugit et officia consectetur omnis molestiae ducimus accusantium deleniti quae, ut similique labore esse nisi reiciendis vitae consequuntur? Magnam, enim!
-                    </p>
-                    <div class="project-links">
-                        <a href="https://your-project-demo.com" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                            Live Demo
-                        </a>
-                        <a href="https://github.com/yourusername/project1" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                            </svg>
-                            Source Code
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="project-carousel" data-carousel="1">
-                    <button class="carousel-arrow prev" onclick="moveSlide(1, -1)">‹</button>
-                    <button class="carousel-arrow next" onclick="moveSlide(1, 1)">›</button>
-                    <div class="carousel-container">
-                        <div class="carousel-slide">
-                            <img src="project2-img1.jpg" alt="Project 2 - Screenshot 1">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project2-img2.jpg" alt="Project 2 - Screenshot 2">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project2-img3.jpg" alt="Project 2 - Screenshot 3">
-                        </div>
-                    </div>
-                    <div class="carousel-controls">
-                        <span class="carousel-dot active" onclick="goToSlide(1, 0)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(1, 1)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(1, 2)"></span>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Project Name 2</h3>
-                    <p class="project-description">
-                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quam rerum tempore adipisci quos, maxime, sequi corporis quo veniam quas itaque quaerat nihil reiciendis quasi omnis consequuntur nulla animi, ad illum.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://your-project-demo.com" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                            Live Demo
-                        </a>
-                        <a href="https://github.com/yourusername/project2" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                            </svg>
-                            Source Code
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="project-carousel" data-carousel="2">
-                    <button class="carousel-arrow prev" onclick="moveSlide(2, -1)">‹</button>
-                    <button class="carousel-arrow next" onclick="moveSlide(2, 1)">›</button>
-                    <div class="carousel-container">
-                        <div class="carousel-slide">
-                            <img src="project3-img1.jpg" alt="Project 3 - Screenshot 1">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project3-img3.jpg" alt="Project 3 - Screenshot 2">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="project3-img3.jpg" alt="Project 3 - Screenshot 3">
-                        </div>
-                    </div>
-                    <div class="carousel-controls">
-                        <span class="carousel-dot active" onclick="goToSlide(2, 0)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(2, 1)"></span>
-                        <span class="carousel-dot" onclick="goToSlide(2, 2)"></span>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Project Name 3</h3>
-                    <p class="project-description">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro ipsa est quia ducimus similique velit tempora dignissimos sequi, reprehenderit ut illum quaerat? Tenetur debitis delectus ratione maiores sequi dolor blanditiis!
-                    </p>
-                    <div class="project-links">
-                        <a href="https://your-project-demo.com" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                            Live Demo
-                        </a>
-                        <a href="https://github.com/yourusername/project3" target="_blank" class="project-link">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                            </svg>
-                            Source Code
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section id="contact" class="fade-in">
-        <div class="section-label">Get In Touch</div>
-        <h2>Let's connect</h2>
-        <div class="contact-content">
-            <p class="contact-intro">
-                Looking for an apprenticeship opportunity? I'm eager to learn and contribute. Feel free to reach out!
-            </p>
-            
-            <div id="formMessage" class="form-message"></div>
-            
-            <form class="contact-form" action="https://formspree.io/f/mnjbjjqo" method="POST" id="contactForm">
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="_replyto" required>
-                    </div>
-                </div>
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" required></textarea>
-                </div>
-                <input type="hidden" name="_subject" value="New message from portfolio!">
-                <input type="hidden" name="_next" value="#contact">
-                <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
-            </form>
-        </div>
-    </section>
-
-    <footer>
-        <div class="social-links">
-            <a href="https://github.com/bryanfrisco" target="_blank">GitHub</a>
-            <a href="https://linkedin.com/in/bryanfrisco" target="_blank">LinkedIn</a>
-            <a href="/cdn-cgi/l/email-protection#dbb9a9a2bab5f5bda9b2a8b8b49bbea3bab6abb7bef5b8b4b6">Email</a>
-        </div>
-        <p>&copy; 2026 Bryan Frisco Peraira. All rights reserved.</p>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-        // Carousel functionality
-        const carousels = document.querySelectorAll('.project-carousel');
-        const currentSlides = [0, 0, 0]; // Track current slide for each carousel
+    <dialog class="lightbox" id="lightbox" aria-label="Certificate">
+        <img id="lightbox-img" src="" alt="">
+        <form method="dialog"><button class="btn btn-ghost" type="submit" data-i18n="lightbox.close">Close</button></form>
+    </dialog>
 
-        function moveSlide(carouselIndex, direction) {
-            const carousel = carousels[carouselIndex];
-            const container = carousel.querySelector('.carousel-container');
-            const slides = carousel.querySelectorAll('.carousel-slide');
-            const dots = carousel.querySelectorAll('.carousel-dot');
-            
-            currentSlides[carouselIndex] += direction;
-            
-            // Loop around
-            if (currentSlides[carouselIndex] < 0) {
-                currentSlides[carouselIndex] = slides.length - 1;
-            } else if (currentSlides[carouselIndex] >= slides.length) {
-                currentSlides[carouselIndex] = 0;
-            }
-            
-            updateCarousel(carouselIndex);
-        }
-
-        function goToSlide(carouselIndex, slideIndex) {
-            currentSlides[carouselIndex] = slideIndex;
-            updateCarousel(carouselIndex);
-        }
-
-        function updateCarousel(carouselIndex) {
-            const carousel = carousels[carouselIndex];
-            const container = carousel.querySelector('.carousel-container');
-            const dots = carousel.querySelectorAll('.carousel-dot');
-            
-            container.style.transform = `translateX(-${currentSlides[carouselIndex] * 100}%)`;
-            
-            dots.forEach((dot, index) => {
-                dot.classList.toggle('active', index === currentSlides[carouselIndex]);
-            });
-        }
-
-        // Auto-advance slides
-        setInterval(() => {
-            carousels.forEach((_, index) => {
-                moveSlide(index, 1);
-            });
-        }, 5000);
-
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-
-        // Scroll animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-                });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-        // Ini untuk tidak langsung ke halaman formspree
-        const form = document.getElementById('contactForm');
-        const formMessage = document.getElementById('formMessage');
-        const submitBtn = document.getElementById('submitBtn');
-
-        if (form) {
-            form.addEventListener('submit', async function(e) {
-                e.preventDefault();
-                
-                submitBtn.disabled = true;
-                submitBtn.textContent = 'Sending...';
-                
-                const formData = new FormData(form);
-                
-                try {
-                    const response = await fetch(form.action, {
-                        method: 'POST',
-                        body: formData,
-                        headers: {
-                            'Accept': 'application/json'
-                        }
-                    });
-                    
-                    if (response.ok) {
-                        formMessage.textContent = 'Thank you! Your message has been sent successfully. I\'ll get back to you soon!';
-                        formMessage.className = 'form-message success';
-                        formMessage.style.display = 'block';
-                        form.reset();
-                        
-                        setTimeout(() => {
-                            formMessage.style.display = 'none';
-                        }, 5000);
-                    } else {
-                        throw new Error('Form submission failed');
-                    }
-                } catch (error) {
-                    formMessage.textContent = 'Oops! There was a problem sending your message. Please try again or contact me directly via email.';
-                    formMessage.className = 'form-message error';
-                    formMessage.style.display = 'block';
-                }
-                
-                // Re-enable button
-                submitBtn.disabled = false;
-                submitBtn.textContent = 'Send Message';
-            });
-        }
-    </script>
+    <script src="/assets/js/config.js"></script>
+    <script src="/assets/js/lang-id.js"></script>
+    <script src="/assets/js/site.js"></script>
 </body>
 </html>
