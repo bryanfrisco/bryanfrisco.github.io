@@ -48,7 +48,7 @@ Butuh Node.js dan akun Cloudflare (gratis). Jalankan perintah dari folder `worke
 6. **Unggah CV** ke KV (file PDF tidak pernah masuk repo):
 
    ```bash
-   npx wrangler kv key put --binding STORE --remote "file:cv" --path "C:/Users/frisco/Downloads/BRYAN FRISCO PERAIRA/CV_Bryan_Frisco_Peraira_ATS.pdf"
+   npx wrangler kv key put --binding STORE --remote "file:cv" --path "C:/Users/frisco/Downloads/BRYAN FRISCO PERAIRA/Bryan-Frisco-Peraira-CV.pdf"
    ```
 
 7. **Deploy**, lalu catat alamat `https://bryanfrisco-contact.<subdomain>.workers.dev` yang muncul.
