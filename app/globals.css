@@ -1,0 +1,192 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0a0a0a;
+  --color-raise: #121211;
+  --color-paper: #f5f5f0;
+  --color-lime: #b6ff45;
+  --color-muted: #8f8f88;
+  --color-line: rgb(245 245 240 / 0.12);
+  --color-line-strong: rgb(245 245 240 / 0.24);
+
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- Base ---------- */
+
+html {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-variation-settings: 'wdth' 100;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection { background: var(--color-lime); color: var(--color-ink); }
+
+:focus-visible {
+  outline: 2px solid var(--color-lime);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+@layer components {
+/* ---------- Type ---------- */
+
+.display {
+  font-weight: 900;
+  font-variation-settings: 'wdth' 118;
+  letter-spacing: -0.045em;
+  line-height: 0.84;
+  text-transform: uppercase;
+}
+
+.heading {
+  font-weight: 800;
+  font-variation-settings: 'wdth' 108;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+.label::before {
+  content: '';
+  width: 2rem;
+  height: 1px;
+  background: var(--color-lime);
+}
+
+.prose-measure { max-width: 62ch; }
+
+/* ---------- Controls ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.975rem;
+  line-height: 1;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s var(--ease-out-expo);
+}
+.btn svg { transition: transform 0.3s var(--ease-out-expo); }
+.btn:hover svg { transform: translate(2px, -2px); }
+.btn-lime { background: var(--color-lime); color: var(--color-ink); }
+.btn-lime:hover { background: var(--color-paper); }
+.btn-ghost { border: 1px solid var(--color-line-strong); color: var(--color-paper); }
+.btn-ghost:hover { border-color: var(--color-paper); }
+.btn:disabled { opacity: 0.6; cursor: progress; }
+
+.link-line {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.35s var(--ease-out-expo), color 0.2s;
+}
+.link-line:hover { background-size: 100% 1px; }
+
+.chip {
+  display: inline-block;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  color: var(--color-paper);
+  white-space: nowrap;
+}
+
+/* ---------- Hero ---------- */
+
+.hero-photo {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+.hero-name .line { display: block; overflow: hidden; padding-bottom: 0.04em; }
+.hero-name .line > span { display: block; }
+
+.crosshair {
+  position: absolute;
+  background: var(--color-lime);
+  opacity: 0.55;
+}
+
+/* Hide hero pieces until GSAP plays them; a CSS fallback shows them anyway. */
+.js-motion [data-hero] { visibility: hidden; animation: hero-failsafe 0s 2.5s forwards; }
+@keyframes hero-failsafe { to { visibility: visible; } }
+
+/* ---------- Work showcase ---------- */
+
+.work-media-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  background: var(--color-raise);
+  border-radius: 6px;
+}
+
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.phones img { border-radius: 1.4rem; border: 1px solid var(--color-line-strong); }
+
+/* ---------- Horizontal gallery ---------- */
+
+.hscroll { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+
+/* ---------- Form ---------- */
+
+.field label { display: block; font-size: 0.875rem; color: var(--color-muted); margin-bottom: 0.4rem; }
+.field input,
+.field textarea {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--color-line-strong);
+  padding: 0.6rem 0;
+  color: var(--color-paper);
+  font: inherit;
+  transition: border-color 0.2s;
+}
+.field textarea { resize: vertical; min-height: 7rem; }
+.field input:focus,
+.field textarea:focus { outline: none; border-color: var(--color-lime); }
+.field [aria-invalid='true'] { border-color: #ff8a7a; }
+
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+.status-ok { color: var(--color-lime); }
+.status-error { color: #ff8a7a; }
+
+}
+
+/* ---------- Lightbox ---------- */
+
+dialog.lightbox { background: transparent; border: 0; padding: 0; max-width: min(92vw, 1100px); margin: auto; }
+dialog.lightbox::backdrop { background: rgb(10 10 10 / 0.88); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

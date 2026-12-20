@@ -57,13 +57,11 @@ Butuh Node.js dan akun Cloudflare (gratis). Jalankan perintah dari folder `worke
    npx wrangler deploy
    ```
 
-8. **Sambungkan ke website.** Isi `assets/js/config.js`:
+8. **Sambungkan ke website.** Isi `lib/site.ts` di root repo:
 
-   ```js
-   window.SITE_CONFIG = {
-       contactApi: 'https://bryanfrisco-contact.<subdomain>.workers.dev',
-       turnstileSiteKey: '<Site Key dari langkah 3>'
-   };
+   ```ts
+   contactApi: 'https://bryanfrisco-contact.<subdomain>.workers.dev',
+   turnstileSiteKey: '<Site Key dari langkah 3>',
    ```
 
 9. **Matikan form Formspree lama** di dashboard Formspree, supaya bot tidak bisa mengirim langsung ke sana.
