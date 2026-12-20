@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     lastName: 'Peraira',
   },
   twitter: { card: 'summary_large_image' },
+  verification: { google: 'u84EPDmr2MZtLzWWcf6DeMsm8LBHMyBnoBpk5A78dII' },
 };
 
 export const viewport: Viewport = {
