@@ -25,10 +25,13 @@ export default function Nav() {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
+  // The mobile menu sits outside <header>: the header's backdrop blur would
+  // otherwise turn it into the containing block for the fixed menu.
   return (
+    <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
-        scrolled ? 'border-b border-line bg-ink/85 backdrop-blur-md' : 'border-b border-transparent'
+        open ? 'border-b border-line bg-ink' : scrolled ? 'border-b border-line bg-ink/85 backdrop-blur-md' : 'border-b border-transparent'
       }`}
     >
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5 md:h-20 md:px-10">
@@ -72,11 +75,12 @@ export default function Nav() {
           </button>
         </div>
       </div>
+    </header>
 
       <div
         id="mobile-menu"
         hidden={!open}
-        className="fixed inset-x-0 bottom-0 top-16 bg-ink px-5 pb-10 pt-6 md:hidden"
+        className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-ink px-5 pb-10 pt-6 md:hidden"
       >
         <ul className="flex flex-col">
           {LINKS.map((k) => (
@@ -94,6 +98,6 @@ export default function Nav() {
         </ul>
         <p className="mt-8 text-muted">{c.hero.status}</p>
       </div>
-    </header>
+    </>
   );
 }
