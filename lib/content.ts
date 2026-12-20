@@ -271,7 +271,7 @@ const en = {
     award: '3rd place with the university basketball team, ESGUL FEST 2025',
     outsideTitle: 'Outside code',
     outside:
-      'Padel is my main sport. I also play golf, billiards, bowling, mini soccer and basketball. I like cybersecurity, AI tools and making games.',
+      'I play a bit of everything: padel, mini soccer, basketball, billiards, bowling and rafting. I also like cybersecurity, AI tools and making games.',
     view: 'View certificate',
   },
   contact: {
@@ -545,7 +545,7 @@ const id: Content = {
     award: 'Juara 3 bersama tim basket kampus, ESGUL FEST 2025',
     outsideTitle: 'Di luar kode',
     outside:
-      'Padel adalah olahraga utama saya. Saya juga main golf, biliar, bowling, mini soccer, dan basket. Saya suka keamanan siber, tools AI, dan membuat game.',
+      'Saya main banyak olahraga: padel, mini soccer, basket, biliar, bowling, dan rafting. Saya juga suka keamanan siber, tools AI, dan membuat game.',
     view: 'Lihat sertifikat',
   },
   contact: {
