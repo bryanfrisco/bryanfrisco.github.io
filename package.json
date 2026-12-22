@@ -2,7 +2,7 @@
   "name": "bryanfrisco-portfolio",
   "version": "2.0.0",
   "private": true,
-  "description": "Portfolio of Bryan Frisco Peraira, software developer for ERP and backend.",
+  "description": "Portfolio of Bryan Frisco Peraira, full-stack developer for ERP, backend and mobile.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

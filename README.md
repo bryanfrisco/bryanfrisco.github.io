@@ -1,6 +1,6 @@
 # bryanfrisco.github.io
 
-Portfolio of Bryan Frisco Peraira, software developer for ERP and backend. Live at **https://bryanfrisco.github.io**.
+Portfolio of Bryan Frisco Peraira, full-stack developer for ERP, backend and mobile. Live at **https://bryanfrisco.github.io**.
 
 ## Stack
 

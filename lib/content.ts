@@ -32,9 +32,9 @@ const GH = 'https://github.com/bryanfrisco';
 
 const en = {
   meta: {
-    title: 'Bryan Frisco Peraira | Software Developer, ERP & Backend',
+    title: 'Bryan Frisco Peraira | Full-stack Developer, ERP, Backend & Mobile',
     description:
-      'Bryan Frisco Peraira is a software developer in Jakarta who builds Odoo ERP modules, backend services, and web and mobile apps. Open to full-time and freelance work.',
+      'Bryan Frisco Peraira is a full-stack developer in Jakarta who builds Odoo ERP modules, backend services, and web and mobile apps, from the database to the screen. Open to full-time and freelance work.',
   },
   ui: {
     skip: 'Skip to content',
@@ -51,7 +51,7 @@ const en = {
   },
   hero: {
     fullName: 'Bryan Frisco Peraira, Jakarta',
-    role: 'Software Developer, ERP & Backend',
+    role: 'Full-stack Developer, ERP, Backend & Mobile',
     intro:
       'I build business software people use every day: Odoo modules, web and mobile apps. My helpdesk and IT asset apps run in production at PT Stargate Pasific Resources.',
     ctaWork: 'View my work',
@@ -63,7 +63,7 @@ const en = {
   about: {
     label: 'About me',
     statement:
-      'I learned ERP and backend development because my office needed it. Today the modules I build are used across the company, every day.',
+      'I learned full-stack development, from ERP backends to web and mobile screens, because my office needed it. Today the modules I build are used across the company, every day.',
     body:
       "I joined the Corporate IT team at PT Stargate Pasific Resources as an intern in February 2026. The company runs on Odoo, so I learned Python, OWL and PostgreSQL by solving real problems for finance, procurement and HR. That's still how I work: learn what the job needs, ship it through staging and user testing, then stay close to the people using it.",
     facts: [
@@ -308,9 +308,9 @@ export type Content = typeof en;
 
 const id: Content = {
   meta: {
-    title: 'Bryan Frisco Peraira | Software Developer, ERP & Backend',
+    title: 'Bryan Frisco Peraira | Full-stack Developer, ERP, Backend & Mobile',
     description:
-      'Bryan Frisco Peraira adalah software developer di Jakarta yang membangun modul ERP Odoo, layanan backend, serta aplikasi web dan mobile. Terbuka untuk kerja full-time dan freelance.',
+      'Bryan Frisco Peraira adalah full-stack developer di Jakarta yang membangun modul ERP Odoo, layanan backend, serta aplikasi web dan mobile, dari database sampai tampilan. Terbuka untuk kerja full-time dan freelance.',
   },
   ui: {
     skip: 'Langsung ke isi',
@@ -327,7 +327,7 @@ const id: Content = {
   },
   hero: {
     fullName: 'Bryan Frisco Peraira, Jakarta',
-    role: 'Software Developer, ERP & Backend',
+    role: 'Full-stack Developer, ERP, Backend & Mobile',
     intro:
       'Saya membangun software bisnis yang dipakai setiap hari: modul Odoo, aplikasi web dan mobile. Aplikasi helpdesk dan aset TI buatan saya berjalan di produksi di PT Stargate Pasific Resources.',
     ctaWork: 'Lihat karya saya',
@@ -339,7 +339,7 @@ const id: Content = {
   about: {
     label: 'Tentang saya',
     statement:
-      'Saya belajar ERP dan backend karena kantor saya membutuhkannya. Sekarang modul yang saya buat dipakai di seluruh perusahaan, setiap hari.',
+      'Saya belajar full-stack, dari backend ERP sampai tampilan web dan mobile, karena kantor saya membutuhkannya. Sekarang modul yang saya buat dipakai di seluruh perusahaan, setiap hari.',
     body:
       'Saya bergabung dengan tim Corporate IT PT Stargate Pasific Resources sebagai intern pada Februari 2026. Perusahaan ini berjalan di Odoo, jadi saya belajar Python, OWL, dan PostgreSQL sambil menyelesaikan masalah nyata untuk finance, procurement, dan HR. Cara kerja saya masih sama: pelajari yang dibutuhkan, rilis lewat staging dan uji pengguna, lalu tetap dekat dengan orang yang memakainya.',
     facts: [
