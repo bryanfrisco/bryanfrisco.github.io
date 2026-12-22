@@ -204,6 +204,7 @@ const en = {
     hint: 'Drag or scroll sideways',
     items: [
       { title: 'Smoking and vape detection', kind: 'Team project, 2026', summary: 'Object detection for up to five cameras, AI verification of each violation and GPS-tagged alerts.', stack: 'Python, YOLO, Gemini' },
+      { title: 'Stargo SuperApp', kind: 'For the office, 2026', summary: 'The employee app: attendance with GPS geofencing that still works offline, leave, reimbursement, business travel and an approval inbox, connected to Odoo through a Dart gateway.', stack: 'Flutter, Dart, Serverpod, Odoo 17' },
       { title: 'Intern attendance', kind: 'For the office, 2026', summary: 'An installable web app with GPS geofencing and monthly timesheet export.', stack: 'Next.js, TypeScript, Supabase' },
       { title: 'Bersihku', kind: 'Freelance, 2026', summary: 'Cleanliness management for SMK Hang Tuah 1: rosters, reports with PDF export and a photo gallery.', stack: 'HTML, CSS, JavaScript', href: `${GH}/bersihku` },
       { title: 'Langkah Berdaya', kind: 'Freelance, 2026', summary: 'A bilingual landing page for a community empowerment NGO.', stack: 'HTML, CSS, JavaScript', href: `${GH}/Langkah-Berdaya-Web` },
@@ -219,7 +220,7 @@ const en = {
     nowTitle: 'Working on now',
     now: [
       'Moving the company’s custom modules from Odoo 17 to 18',
-      'Connecting ERP modules to the employee super app',
+      'Building the employee super app in Flutter, connected to Odoo',
       'Reviewing the spec for a host-to-host bank integration',
     ],
     items: [
@@ -253,10 +254,10 @@ const en = {
     title: 'Tools I use to ship.',
     groups: [
       { name: 'Enterprise applications', items: ['Odoo 17 and 18', 'Odoo ORM', 'QWeb reports', 'Odoo Studio'] },
-      { name: 'Backend', items: ['Python', 'FastAPI', 'PHP', 'Laravel', 'Filament'] },
+      { name: 'Backend', items: ['Python', 'FastAPI', 'Dart', 'Serverpod', 'PHP', 'Laravel', 'Filament'] },
       { name: 'Frontend', items: ['TypeScript', 'JavaScript', 'Next.js', 'Astro', 'OWL', 'HTML and CSS'] },
-      { name: 'Mobile', items: ['React Native', 'Expo'] },
-      { name: 'Database', items: ['PostgreSQL', 'MySQL and MariaDB', 'SQLite', 'Supabase'] },
+      { name: 'Mobile', items: ['Flutter', 'React Native', 'Expo'] },
+      { name: 'Database', items: ['PostgreSQL', 'MySQL and MariaDB', 'SQLite', 'Supabase', 'Redis'] },
       { name: 'Tools and infrastructure', items: ['Docker', 'Git and GitHub', 'Linux', 'MQTT', 'Postman'] },
     ],
   },
@@ -478,6 +479,7 @@ const id: Content = {
     hint: 'Geser ke samping',
     items: [
       { title: 'Deteksi rokok dan vape', kind: 'Proyek tim, 2026', summary: 'Deteksi objek untuk hingga lima kamera, verifikasi AI setiap pelanggaran, dan peringatan bertanda GPS.', stack: 'Python, YOLO, Gemini' },
+      { title: 'Stargo SuperApp', kind: 'Untuk kantor, 2026', summary: 'Aplikasi karyawan: absen dengan geofence GPS yang tetap jalan saat offline, cuti, reimburse, perjalanan dinas, dan kotak persetujuan, tersambung ke Odoo lewat gateway Dart.', stack: 'Flutter, Dart, Serverpod, Odoo 17' },
       { title: 'Absensi intern', kind: 'Untuk kantor, 2026', summary: 'Web app yang bisa dipasang, dengan geofencing GPS dan ekspor timesheet bulanan.', stack: 'Next.js, TypeScript, Supabase' },
       { title: 'Bersihku', kind: 'Freelance, 2026', summary: 'Manajemen kebersihan untuk SMK Hang Tuah 1: jadwal piket, laporan dengan ekspor PDF, dan galeri foto.', stack: 'HTML, CSS, JavaScript', href: `${GH}/bersihku` },
       { title: 'Langkah Berdaya', kind: 'Freelance, 2026', summary: 'Landing page dua bahasa untuk LSM pemberdayaan masyarakat.', stack: 'HTML, CSS, JavaScript', href: `${GH}/Langkah-Berdaya-Web` },
@@ -493,7 +495,7 @@ const id: Content = {
     nowTitle: 'Sedang dikerjakan',
     now: [
       'Memindahkan modul kustom perusahaan dari Odoo 17 ke 18',
-      'Menghubungkan modul ERP ke super app karyawan',
+      'Membangun super app karyawan dengan Flutter, tersambung ke Odoo',
       'Meninjau spesifikasi integrasi host-to-host dengan bank',
     ],
     items: [
@@ -527,10 +529,10 @@ const id: Content = {
     title: 'Alat yang saya pakai untuk merilis.',
     groups: [
       { name: 'Aplikasi enterprise', items: ['Odoo 17 dan 18', 'Odoo ORM', 'Laporan QWeb', 'Odoo Studio'] },
-      { name: 'Backend', items: ['Python', 'FastAPI', 'PHP', 'Laravel', 'Filament'] },
+      { name: 'Backend', items: ['Python', 'FastAPI', 'Dart', 'Serverpod', 'PHP', 'Laravel', 'Filament'] },
       { name: 'Frontend', items: ['TypeScript', 'JavaScript', 'Next.js', 'Astro', 'OWL', 'HTML dan CSS'] },
-      { name: 'Mobile', items: ['React Native', 'Expo'] },
-      { name: 'Database', items: ['PostgreSQL', 'MySQL dan MariaDB', 'SQLite', 'Supabase'] },
+      { name: 'Mobile', items: ['Flutter', 'React Native', 'Expo'] },
+      { name: 'Database', items: ['PostgreSQL', 'MySQL dan MariaDB', 'SQLite', 'Supabase', 'Redis'] },
       { name: 'Tools dan infrastruktur', items: ['Docker', 'Git dan GitHub', 'Linux', 'MQTT', 'Postman'] },
     ],
   },

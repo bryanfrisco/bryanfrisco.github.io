@@ -54,7 +54,7 @@ const jsonLd = {
       description: 'Full-stack developer in Jakarta who builds Odoo ERP modules, backend services, and web and mobile apps.',
       address: { '@type': 'PostalAddress', addressLocality: 'Jakarta', addressCountry: 'ID' },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universitas Esa Unggul' },
-      knowsAbout: ['Odoo', 'ERP', 'Python', 'PostgreSQL', 'FastAPI', 'Next.js', 'React Native', 'Supabase', 'Full-stack development', 'Backend development', 'Mobile development'],
+      knowsAbout: ['Odoo', 'ERP', 'Python', 'PostgreSQL', 'FastAPI', 'Next.js', 'Flutter', 'Dart', 'React Native', 'Supabase', 'Full-stack development', 'Backend development', 'Mobile development'],
       knowsLanguage: ['id', 'en'],
       sameAs: [SITE.github],
     },
